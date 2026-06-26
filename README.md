@@ -1,3 +1,6 @@
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Architects+Daughter&color=7AF79A&size=30&lines=Hey!+I'm+Kurre+Thanusree!;Welcome+to+my+GitHub+Profile!;Let%E2%80%99s+build+something+amazing!" alt="Typing SVG" />
+</div>
 # 👩‍💻 Kurre Thanusree
 
 ## 🚀 From Bricks to Bytes: Constructing a Career in AI & Data Science
